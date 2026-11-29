@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رواق</title>
+<meta name="description" content="رواق؛ یادگیری و توسعه فردی با کمک هوش مصنوعی.">
+<meta name="theme-color" content="#12233A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#profile">رواق</a>
+    <nav id="nav" aria-label="صفحه‌ها">
+      <a href="#profile" data-p="profile">پروفایل</a>
+      <a href="#courses" data-p="courses">دوره‌ها</a>
+      <a href="#university" data-p="university">دانشگاه هوش مصنوعی</a>
+      <a href="#checklist" data-p="checklist">چک لیست</a>
+      <a href="#ai" data-p="ai">AI</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ پروفایل ============ -->
+<section class="page" id="page-profile" data-title="پروفایل">
+  <div class="wrap">
+
+    <div class="me">
+      <div class="avatar" aria-hidden="true">ع</div>
+      <div class="me-info">
+        <h1>علی رضایی</h1>
+        <p class="sub">مسیر من: توسعه فردی و مهارت‌های کاری</p>
+        <div class="xp">
+          <div class="xp-top"><span>سطح ۷ · کاوشگر</span><span>۲٬۴۰۰ از ۳٬۵۰۰ امتیاز تا سطح ۸</span></div>
+          <div class="bar" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" aria-label="پیشرفت تا سطح بعد"><i style="width:68%"></i></div>
+        </div>
+      </div>
+      <div class="rank">
+        <span class="rank-l">رتبهٔ شما</span>
+        <b>۱۲۴</b>
+        <span class="rank-s">از ۱۲٬۴۸۰ نفر</span>
+        <span class="rank-t">۱٪ برتر این ماه</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div><b>۱۲۶</b><span>ساعت مطالعه</span></div>
+      <div><b>۹</b><span>دورهٔ تکمیل‌شده</span></div>
+      <div><b>۲۱</b><span>روز پیاپی</span></div>
+      <div><b>۴٬۸۲۰</b><span>امتیاز کل</span></div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <div class="card-h"><h2>دوره‌های در حال یادگیری</h2><span>۳ دوره</span></div>
+        <ul class="courses">
+          <li><div><h3>مدیریت زمان و تمرکز</h3><span>۷ از ۱۰ درس</span></div><div class="bar"><i style="width:70%"></i></div><em>۷۰٪</em></li>
+          <li><div><h3>مهارت‌های ارتباطی</h3><span>۴ از ۱۲ درس</span></div><div class="bar"><i style="width:33%"></i></div><em>۳۳٪</em></li>
+          <li><div><h3>ایمیل‌نویسی حرفه‌ای</h3><span>۱ از ۶ درس</span></div><div class="bar"><i style="width:16%"></i></div><em>۱۶٪</em></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-h"><h2>اهداف این هفته</h2><span id="goalCount">۲ از ۴</span></div>
+        <ul class="goals" id="goals">
+          <li><label><input type="checkbox" checked> ۳ ساعت مطالعه</label></li>
+          <li><label><input type="checkbox" checked> تمام‌کردن یک دوره</label></li>
+          <li><label><input type="checkbox"> ثبت یادداشت روزانه</label></li>
+          <li><label><input type="checkbox"> ۵ روز پیاپی ورود</label></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>نشان‌ها</h2><span>۴ از ۸ نشان</span></div>
+      <ul class="badges">
+        <li><i>🔥</i><b>۲۱ روز پیاپی</b></li>
+        <li><i>🎓</i><b>اولین دوره</b></li>
+        <li><i>⏱</i><b>۱۰۰ ساعت مطالعه</b></li>
+        <li><i>💬</i><b>اولین گفتگو با AI</b></li>
+        <li class="off"><i>🏆</i><b>۱۰۰ رتبهٔ برتر</b></li>
+        <li class="off"><i>📚</i><b>۲۰ دوره</b></li>
+        <li class="off"><i>🌙</i><b>۳۰ روز پیاپی</b></li>
+        <li class="off"><i>🤝</i><b>معرفی دوست</b></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>پرداخت‌ها</h2><a class="link" href="#profile">دریافت همهٔ فاکتورها</a></div>
+      <div class="pay-sum">
+        <div><span>مجموع پرداختی</span><b>۱٬۱۸۷٬۰۰۰ تومان</b></div>
+        <div><span>اشتراک فعال تا</span><b>۱۴۰۵/۰۹/۱۵</b></div>
+        <div><span>کیف پول</span><b>۴۵٬۰۰۰ تومان</b></div>
+      </div>
+      <div class="scroll-x">
+        <table>
+          <thead><tr><th>شماره</th><th>عنوان</th><th>تاریخ</th><th>مبلغ</th><th>وضعیت</th></tr></thead>
+          <tbody>
+            <tr><td>۱۰۴۲۳</td><td>اشتراک سه‌ماهه</td><td>۱۴۰۵/۰۶/۱۵</td><td>۵۹۷٬۰۰۰</td><td><span class="tag ok">موفق</span></td></tr>
+            <tr><td>۱۰۳۱۸</td><td>دورهٔ مهارت‌های ارتباطی</td><td>۱۴۰۵/۰۴/۰۲</td><td>۳۴۰٬۰۰۰</td><td><span class="tag ok">موفق</span></td></tr>
+            <tr><td>۱۰۲۷۷</td><td>دورهٔ ایمیل‌نویسی حرفه‌ای</td><td>۱۴۰۵/۰۳/۱۸</td><td>۲۵۰٬۰۰۰</td><td><span class="tag wait">در انتظار</span></td></tr>
+            <tr><td>۱۰۱۹۰</td><td>شارژ کیف پول</td><td>۱۴۰۵/۰۲/۱۰</td><td>۱۰۰٬۰۰۰</td><td><span class="tag bad">ناموفق</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>جدول رتبه‌ها</h2><span>این ماه</span></div>
+      <ol class="board">
+        <li><b>۱</b><span>مریم احمدی</span><em>۱۲٬۹۰۰</em></li>
+        <li><b>۲</b><span>امیر حسینی</span><em>۱۱٬۴۵۰</em></li>
+        <li><b>۳</b><span>سارا کریمی</span><em>۱۰٬۸۰۰</em></li>
+        <li class="gap"><b>…</b><span></span><em></em></li>
+        <li class="you"><b>۱۲۴</b><span>شما</span><em>۴٬۸۲۰</em></li>
+      </ol>
+    </div>
+
+    <p class="note">همهٔ اطلاعات این صفحه نمونه است.</p>
+  </div>
+</section>
+
+<!-- ============ در حال ساخت ============ -->
+<section class="page build" id="page-courses" data-title="دوره‌ها" hidden>
+  <div class="wrap"><h1>دوره‌ها</h1><p class="wip"><i aria-hidden="true">🚧</i>در حال ساخت</p></div>
+</section>
+<section class="page build" id="page-university" data-title="دانشگاه هوش مصنوعی" hidden>
+  <div class="wrap"><h1>دانشگاه هوش مصنوعی</h1><p class="wip"><i aria-hidden="true">🚧</i>در حال ساخت</p></div>
+</section>
+<section class="page build" id="page-checklist" data-title="چک لیست" hidden>
+  <div class="wrap"><h1>چک لیست</h1><p class="wip"><i aria-hidden="true">🚧</i>در حال ساخت</p></div>
+</section>
+
+<!-- ============ AI ============ -->
+<section class="page chat-page" id="page-ai" data-title="AI" hidden>
+  <div class="chat">
+    <div class="chat-top">
+      <button class="btn" id="startBtn" type="button">شروع</button>
+      <span class="ctx" id="ctx">هنوز مهارتی انتخاب نشده</span>
+    </div>
+
+    <div class="msgs" id="msgs" role="log" aria-live="polite">
+      <div class="m bot">سلام! برای شروع، روی «شروع» بزن و مهارتی را که می‌خواهی تمرین کنی انتخاب کن.</div>
+    </div>
+
+    <form class="chat-line" id="chatForm" autocomplete="off">
+      <input id="chatInput" type="text" placeholder="پیامت را بنویس..." aria-label="پیام">
+      <button class="btn" type="submit">ارسال</button>
+    </form>
+  </div>
+
+  <dialog id="startDlg" aria-labelledby="dlgTitle">
+    <form method="dialog" id="dlgForm">
+      <div class="dlg-h"><h2 id="dlgTitle">شروع گفتگو</h2><button class="x" type="button" id="dlgClose" aria-label="بستن">✕</button></div>
+      <div class="dlg-cols">
+        <fieldset>
+          <legend>انتخاب مهارت</legend>
+          <div class="skills" id="skills"></div>
+        </fieldset>
+        <div class="extra">
+          <label for="notes">نکات تکمیلی</label>
+          <textarea id="notes" rows="6" placeholder="مثلاً: سطح من مبتدی است و روزی نیم ساعت وقت دارم."></textarea>
+        </div>
+      </div>
+      <div class="dlg-f"><button class="btn ghost" type="button" id="dlgCancel">انصراف</button><button class="btn" type="submit" id="dlgOk">شروع گفتگو</button></div>
+    </form>
+  </dialog>
+</section>
+
+</main>
+<script src="main.js"></script>
+</body>
+</html>
